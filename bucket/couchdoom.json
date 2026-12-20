@@ -1,0 +1,31 @@
+{
+    "version": "1.3.0",
+    "description": "Controller-friendly front end for DoomRunner, ZDL, Doom Launcher, and standalone Doom source ports.",
+    "homepage": "https://github.com/KrisEnigma/couch-doom",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/KrisEnigma/couch-doom/releases/download/v1.3.0/CouchDoom-v1.3.0-windows-x64.zip",
+            "hash": "d8963fa2dbc3953a78977fa56a68058155bbc5948030543fd0c4d9ed1bbfd81b"
+        }
+    },
+    "extract_dir": "CouchDoom",
+    "bin": "CouchDoom.exe",
+    "shortcuts": [
+        [
+            "CouchDoom.exe",
+            "CouchDoom"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/KrisEnigma/couch-doom/releases/download/v$version/CouchDoom-v$version-windows-x64.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                }
+            }
+        }
+    }
+}
